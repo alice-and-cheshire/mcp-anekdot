@@ -1,0 +1,7 @@
+# build output
+/mcp-anekdot
+/bin/
+/dist/
+*.test
+*.out
+.env

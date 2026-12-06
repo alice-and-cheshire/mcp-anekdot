@@ -1,0 +1,38 @@
+[
+  {
+    "annotations": {
+      "idempotentHint": false,
+      "readOnlyHint": true
+    },
+    "description": "Анекдот с anekdot.ru: «расскажи анекдот про котов» — topic «кот», без темы — случайный. Прочитай text дословно и целиком, без вступлений и пояснений, не пересказывай и не исправляй. «Ещё анекдот» — снова этот инструмент с той же темой, повторов не будет. Если ok=false, скажи об этом словами из error и анекдотов не сочиняй.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "topic": {
+          "description": "Одно-два главных слова темы: кот, программист, Штирлиц. Пусто: случайный анекдот.",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "name": "anekdot",
+    "outputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "error": {
+          "type": "string"
+        },
+        "ok": {
+          "type": "boolean"
+        },
+        "text": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "ok"
+      ],
+      "type": "object"
+    }
+  }
+]
